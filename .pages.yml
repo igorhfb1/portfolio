@@ -14,6 +14,12 @@ content:
         fields:
           - { name: imagem, label: Imagem, type: image, required: true }
           - { name: titulo, label: Título, type: string }
+          - { name: titulo_en, label: Título em inglês, type: string }
+          - { name: cliente, label: Cliente, type: string }
+          - { name: ano, label: Ano, type: string }
+          - { name: descricao, label: Descrição, type: text }
+          - { name: descricao_en, label: Descrição em inglês, type: text }
+          - { name: galeria, label: Mais imagens, type: image, list: true }
           - name: categoria
             label: Categoria
             type: select

@@ -37,7 +37,16 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 .filtros{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px}
 .filtros button{padding:4px 0}
 .filtros [aria-pressed=true]{text-decoration:underline;text-underline-offset:6px;font-weight:700}
+#detalhe{padding:32px 0 72px;max-width:1100px;margin:auto}
+#detalhe img{display:block;max-width:100%;height:auto;margin:12px auto}
+#detalhe p{max-width:65ch;margin-bottom:16px;white-space:pre-line}
+#detalhe h2{margin:24px 0 8px}
+[hidden]{display:none!important}
 </style>
+<meta property="og:title" content="Igor Bibeer | Designer Gráfico">
+<meta property="og:description" content="Portfólio de design para mídias digitais e impressas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Ctext x='16' y='22' fill='white' font-family='Arial' font-weight='bold' font-size='16' text-anchor='middle'%3EIB%3C/text%3E%3C/svg%3E">
+<style>.zap{position:fixed;right:16px;bottom:16px;background:var(--fg);color:var(--bg);padding:12px 20px;border-radius:99px;text-decoration:none;font-weight:600}footer{padding-bottom:88px}</style>
 </head>
 <body>
 <nav>
@@ -46,6 +55,8 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 <a href="#contato" data-en="Contact">Contato</a>
 <button id="lang" type="button">English</button>
 </nav>
+
+<article id="detalhe" hidden></article>
 
 <main>
 <h1>IGOR BIBEER</h1>
@@ -78,12 +89,11 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 <a href="https://www.behance.net/igorhfb">Behance</a>
 <a href="https://www.linkedin.com/in/igorbibeer/">LinkedIn</a>
 </footer>
-
-<dialog id="zoom"><img alt="Peça ampliada"></dialog>
+<a class="zap" href="https://wa.me/5522988347621">WhatsApp</a>
 
 <script>
 const EN = {"Todos":"All","Destaques":"Highlights","Social media":"Social media","Documentos":"Documents","Envelopamento e adesivos":"Wraps and decals","Estampas":"Prints","Embalagens":"Packaging"};
-const zoom = document.getElementById("zoom"), grid = document.getElementById("grid"), filtros = document.getElementById("filtros");
+const detalhe = document.getElementById("detalhe"), principal = document.querySelector("main"), grid = document.getElementById("grid"), filtros = document.getElementById("filtros");
 let pecas = [], atual = "Todos";
 function desenhar() {
   const cats = ["Todos", ...new Set(pecas.map(p => p.categoria).filter(Boolean))];
@@ -96,14 +106,35 @@ function desenhar() {
   }));
   grid.replaceChildren(...pecas.filter(p => p.imagem && (atual === "Todos" || p.categoria === atual)).map(p => {
     const b = document.createElement("button"), img = new Image();
-    const src = p.imagem.replace(/^\//, "");
-    b.type = "button"; img.loading = "lazy"; img.src = src; img.alt = p.titulo || p.categoria || "";
+    b.type = "button"; img.loading = "lazy"; img.src = caminho(p.imagem); img.alt = p.titulo || p.categoria || "";
     b.append(img);
-    b.onclick = () => { zoom.firstElementChild.src = src; zoom.showModal(); };
+    b.onclick = () => { location.hash = "peca-" + id(p); };
     return b;
   }));
+  mostrar();
 }
-zoom.onclick = () => zoom.close();
+const caminho = s => s.replace(/^\//, "");
+const id = p => p.imagem.split("/").pop().replace(/[^a-z0-9]+/gi, "-");
+function el(tag, texto) { const e = document.createElement(tag); e.textContent = texto; return e; }
+function mostrar() {
+  const p = pecas.find(x => x.imagem && location.hash === "#peca-" + id(x));
+  principal.hidden = !!p; detalhe.hidden = !p;
+  if (!p) return;
+  const voltar = el("a", en ? "Back to work" : "Voltar aos trabalhos");
+  voltar.href = "#trabalhos";
+  const titulo = (en && p.titulo_en) || p.titulo || p.categoria || "";
+  const texto = (en && p.descricao_en) || p.descricao || "";
+  const fotos = [p.imagem, ...(p.galeria || [])].filter(Boolean).map(s => {
+    const img = new Image(); img.src = caminho(s); img.alt = titulo; return img;
+  });
+  detalhe.replaceChildren(voltar, el("h2", titulo), el("p", [p.cliente, p.ano].filter(Boolean).join(", ")), el("p", texto), ...fotos);
+}
+window.addEventListener("hashchange", () => {
+  mostrar();
+  if (!detalhe.hidden) window.scrollTo(0, 0);
+  else document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
+
 fetch("pecas.json", {cache: "no-cache"}).then(r => r.json())
   .then(d => { pecas = d.pecas.reverse(); desenhar(); })
   .catch(() => grid.textContent = "Não foi possível carregar os trabalhos. Atualize a página.");
