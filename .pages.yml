@@ -25,4 +25,4 @@ content:
             type: select
             required: true
             options:
-              values: [Destaques, Social media, Documentos, Envelopamento e adesivos, Estampas, Embalagens]
+              values: [Destaques, Social media, Campanhas e eventos, Documentos, Embalagens, Envelopamento e adesivos, Estampas e uniformes]

@@ -22,7 +22,7 @@ h1{font-size:clamp(3rem,12.4vw,13rem);line-height:.9;font-stretch:115%;font-weig
 h2{font-size:clamp(1.6rem,3vw,2.4rem);font-stretch:115%;margin-bottom:24px}
 section{padding:56px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
-.grid button{background:var(--tile);aspect-ratio:1;overflow:hidden;padding:0}
+.grid button{background:var(--tile);aspect-ratio:808/632;overflow:hidden;padding:0}
 .grid img{width:100%;height:100%;object-fit:cover;display:block}
 .cats a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(1.3rem,3.5vw,2.6rem);text-decoration:none}
 .cats a:hover{text-decoration:underline}
@@ -92,11 +92,13 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 <a class="zap" href="https://wa.me/5522988347621">WhatsApp</a>
 
 <script>
-const EN = {"Todos":"All","Destaques":"Highlights","Social media":"Social media","Documentos":"Documents","Envelopamento e adesivos":"Wraps and decals","Estampas":"Prints","Embalagens":"Packaging"};
+const EN = {"Campanhas e eventos":"Campaigns and events","Envelopamento e adesivos":"Wraps and decals","Estampas e uniformes":"Prints and uniforms","Todos":"All","Destaques":"Highlights","Social media":"Social media","Documentos":"Documents","Envelopamento e adesivos":"Wraps and decals","Estampas":"Prints","Embalagens":"Packaging"};
 const detalhe = document.getElementById("detalhe"), principal = document.querySelector("main"), grid = document.getElementById("grid"), filtros = document.getElementById("filtros");
+const ORDEM = ["Destaques","Todos","Social media","Campanhas e eventos","Documentos","Embalagens","Envelopamento e adesivos","Estampas e uniformes"];
 let pecas = [], atual = "Todos";
 function desenhar() {
-  const cats = ["Todos", ...new Set(pecas.map(p => p.categoria).filter(Boolean))];
+  const has = new Set(pecas.map(p => p.categoria).filter(Boolean));
+  const cats = [...ORDEM.filter(c => c === "Todos" || has.has(c)), ...[...has].filter(c => !ORDEM.includes(c))];
   filtros.replaceChildren(...cats.map(c => {
     const b = document.createElement("button");
     b.type = "button"; b.textContent = en ? EN[c] || c : c;
@@ -114,7 +116,7 @@ function desenhar() {
   mostrar();
 }
 const caminho = s => s.replace(/^\//, "");
-const id = p => p.imagem.split("/").pop().replace(/[^a-z0-9]+/gi, "-");
+const id = p => p.imagem.split("/").slice(-2).join("-").replace(/[^a-z0-9]+/gi, "-");
 function el(tag, texto) { const e = document.createElement(tag); e.textContent = texto; return e; }
 function mostrar() {
   const p = pecas.find(x => x.imagem && location.hash === "#peca-" + id(x));
@@ -124,7 +126,7 @@ function mostrar() {
   voltar.href = "#trabalhos";
   const titulo = (en && p.titulo_en) || p.titulo || p.categoria || "";
   const texto = (en && p.descricao_en) || p.descricao || "";
-  const fotos = [p.imagem, ...(p.galeria || [])].filter(Boolean).map(s => {
+  const fotos = ((p.galeria && p.galeria.length) ? p.galeria : [p.imagem]).filter(Boolean).map(s => {
     const img = new Image(); img.src = caminho(s); img.alt = titulo; return img;
   });
   detalhe.replaceChildren(voltar, el("h2", titulo), el("p", [p.cliente, p.ano].filter(Boolean).join(", ")), el("p", texto), ...fotos);
@@ -136,7 +138,7 @@ window.addEventListener("hashchange", () => {
 });
 
 fetch("pecas.json", {cache: "no-cache"}).then(r => r.json())
-  .then(d => { pecas = d.pecas.reverse(); desenhar(); })
+  .then(d => { pecas = d.pecas.reverse(); if (pecas.some(p => p.categoria === "Destaques")) atual = "Destaques"; desenhar(); })
   .catch(() => grid.textContent = "Não foi possível carregar os trabalhos. Atualize a página.");
 
 let en = false;
