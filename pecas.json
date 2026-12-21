@@ -2,8 +2,10 @@
   "pecas": [
     {
       "imagem": "imagens/jovem-aprendiz/capa.jpg",
-      "titulo": "Jovem Aprendiz",
-      "titulo_en": "Young Apprentice program",
+      "titulo": "Jovem Aprendiz Rezende",
+      "titulo_en": "Rezende's Young Apprentice program",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2024",
       "galeria": [
         "imagens/jovem-aprendiz/01.jpg",
         "imagens/jovem-aprendiz/02.jpg",
@@ -15,6 +17,8 @@
       "imagem": "imagens/camisas-experiencias-magicas/capa.jpg",
       "titulo": "Camisas Experiências Mágicas",
       "titulo_en": "Magical Experiences shirts",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2023-2026",
       "galeria": [
         "imagens/camisas-experiencias-magicas/01.jpg",
         "imagens/camisas-experiencias-magicas/02.jpg",
@@ -28,6 +32,8 @@
       "imagem": "imagens/adesivo-de-fachada-e-stand/capa.jpg",
       "titulo": "Adesivo de fachada e stand",
       "titulo_en": "Storefront decal and trade-fair stand",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/adesivo-de-fachada-e-stand/01.jpg",
         "imagens/adesivo-de-fachada-e-stand/02.jpg"
@@ -38,6 +44,8 @@
       "imagem": "imagens/totem-assento-sanitario-eco/capa.jpg",
       "titulo": "Totem – Assento Sanitário ECO",
       "titulo_en": "Totem – ECO toilet seat",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/totem-assento-sanitario-eco/01.jpg",
         "imagens/totem-assento-sanitario-eco/02.jpg",
@@ -51,6 +59,8 @@
       "imagem": "imagens/envelopamento-de-frota/capa.jpg",
       "titulo": "Envelopamento de frota",
       "titulo_en": "Fleet wrap",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2025",
       "galeria": [
         "imagens/envelopamento-de-frota/01.jpg",
         "imagens/envelopamento-de-frota/02.jpg",
@@ -63,6 +73,8 @@
       "imagem": "imagens/linha-de-baldes-e-sacos-rezende/capa.jpg",
       "titulo": "Linha de baldes e sacos Rezende",
       "titulo_en": "Rezende buckets and bags line",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/linha-de-baldes-e-sacos-rezende/01.jpg",
         "imagens/linha-de-baldes-e-sacos-rezende/02.jpg",
@@ -78,6 +90,8 @@
       "imagem": "imagens/copos-cafezin/capa.jpg",
       "titulo": "Copos Cafézin",
       "titulo_en": "Cafézin cups",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2025 - 2026",
       "galeria": [
         "imagens/copos-cafezin/01.jpg",
         "imagens/copos-cafezin/02.jpg",
@@ -93,8 +107,10 @@
     },
     {
       "imagem": "imagens/conviver-exercicios/capa.jpg",
-      "titulo": "Conviver – Exercícios",
-      "titulo_en": "Conviver – Exercises",
+      "titulo": "Conviver – Livro de Exercícios",
+      "titulo_en": "Conviver – Exercises Book",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/conviver-exercicios/01.jpg",
         "imagens/conviver-exercicios/02.jpg",
@@ -109,6 +125,8 @@
       "imagem": "imagens/whatsapp-padrao-rezende/capa.jpg",
       "titulo": "WhatsApp Padrão Rezende",
       "titulo_en": "Rezende WhatsApp standard",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2025",
       "galeria": [
         "imagens/whatsapp-padrao-rezende/01.jpg",
         "imagens/whatsapp-padrao-rezende/02.jpg",
@@ -120,6 +138,8 @@
       "imagem": "imagens/termometro-da-vida/capa.jpg",
       "titulo": "Termômetro da Vida",
       "titulo_en": "Life thermometer",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/termometro-da-vida/01.jpg"
       ],
@@ -129,6 +149,8 @@
       "imagem": "imagens/sinalizacao-do-stand-feira-de-sindicos/capa.jpg",
       "titulo": "Sinalização do Stand – Feira de Síndicos",
       "titulo_en": "Trade-fair stand signage",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/sinalizacao-do-stand-feira-de-sindicos/01.jpg",
         "imagens/sinalizacao-do-stand-feira-de-sindicos/02.jpg",
@@ -143,6 +165,8 @@
       "imagem": "imagens/dashboard-comercial/capa.jpg",
       "titulo": "Dashboard Comercial",
       "titulo_en": "Sales dashboard",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/dashboard-comercial/01.jpg",
         "imagens/dashboard-comercial/02.jpg"
@@ -151,8 +175,10 @@
     },
     {
       "imagem": "imagens/revista-morar-mais/capa.jpg",
-      "titulo": "Revista Morar Mais",
-      "titulo_en": "Morar Mais magazine",
+      "titulo": "Publicidade em Revista Morar Mais",
+      "titulo_en": "Morar Mais magazine ad",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/revista-morar-mais/01.jpg"
       ],
@@ -162,6 +188,8 @@
       "imagem": "imagens/guia-pratico-de-social-media/capa.jpg",
       "titulo": "Guia Prático de Social Media",
       "titulo_en": "Social media practical guide",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/guia-pratico-de-social-media/01.jpg",
         "imagens/guia-pratico-de-social-media/02.jpg",
@@ -176,6 +204,8 @@
       "imagem": "imagens/apostila-forca-de-vendas/capa.jpg",
       "titulo": "Apostila Força de Vendas",
       "titulo_en": "Sales Force workbook",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2022-2026",
       "galeria": [
         "imagens/apostila-forca-de-vendas/01.jpg",
         "imagens/apostila-forca-de-vendas/02.jpg",
@@ -190,6 +220,8 @@
       "imagem": "imagens/apostila-alinhamento-estrategico/capa.jpg",
       "titulo": "Apostila Alinhamento Estratégico",
       "titulo_en": "Strategic Alignment workbook",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2025",
       "galeria": [
         "imagens/apostila-alinhamento-estrategico/01.jpg",
         "imagens/apostila-alinhamento-estrategico/02.jpg",
@@ -204,6 +236,8 @@
       "imagem": "imagens/eu-transformo/capa.jpg",
       "titulo": "Eu Transformo",
       "titulo_en": "Eu Transformo",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2025",
       "galeria": [
         "imagens/eu-transformo/01.jpg",
         "imagens/eu-transformo/02.jpg",
@@ -215,6 +249,8 @@
       "imagem": "imagens/experiencias-magicas-2025-salvador/capa.jpg",
       "titulo": "Experiências Mágicas 2025 – Salvador",
       "titulo_en": "Magical Experiences 2025 – Salvador",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/experiencias-magicas-2025-salvador/01.jpg",
         "imagens/experiencias-magicas-2025-salvador/02.jpg",
@@ -230,6 +266,8 @@
       "imagem": "imagens/dia-do-cliente/capa.jpg",
       "titulo": "Dia do Cliente",
       "titulo_en": "Customer Day",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2023",
       "galeria": [
         "imagens/dia-do-cliente/01.jpg",
         "imagens/dia-do-cliente/02.jpg"
@@ -240,6 +278,8 @@
       "imagem": "imagens/conecta-profissionais/capa.jpg",
       "titulo": "Conecta Profissionais",
       "titulo_en": "Conecta Profissionais",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/conecta-profissionais/01.jpg",
         "imagens/conecta-profissionais/02.jpg",
@@ -253,6 +293,8 @@
       "imagem": "imagens/vemprarezende-campanha-de-promocao/capa.jpg",
       "titulo": "#VemPraRezende – Campanha de Promoção",
       "titulo_en": "#VemPraRezende – Promotion campaign",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2025",
       "galeria": [
         "imagens/vemprarezende-campanha-de-promocao/01.jpg",
         "imagens/vemprarezende-campanha-de-promocao/02.jpg",
@@ -266,8 +308,10 @@
     },
     {
       "imagem": "imagens/banners-para-e-commerce/capa.jpg",
-      "titulo": "Banners para E-commerce",
-      "titulo_en": "E-commerce banners",
+      "titulo": "Rezende: Banners para E-commerce",
+      "titulo_en": "Rezende: E-commerce banners",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2022 a 2026",
       "galeria": [
         "imagens/banners-para-e-commerce/01.jpg",
         "imagens/banners-para-e-commerce/02.jpg",
@@ -287,6 +331,8 @@
       "imagem": "imagens/aniversario-rezende/capa.jpg",
       "titulo": "Aniversário Rezende",
       "titulo_en": "Rezende Anniversary",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2024",
       "galeria": [
         "imagens/aniversario-rezende/01.jpg",
         "imagens/aniversario-rezende/02.jpg",
@@ -299,6 +345,8 @@
       "imagem": "imagens/cartilha-digital-de-social-media/capa.jpg",
       "titulo": "Cartilha Digital de Social Media",
       "titulo_en": "Social media digital guide",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/cartilha-digital-de-social-media/01.jpg",
         "imagens/cartilha-digital-de-social-media/02.jpg",
@@ -315,23 +363,11 @@
       "categoria": "Social media"
     },
     {
-      "imagem": "imagens/posts-avulsos/capa.jpg",
-      "titulo": "Posts avulsos",
-      "titulo_en": "Standalone posts",
-      "galeria": [
-        "imagens/posts-avulsos/01.jpg",
-        "imagens/posts-avulsos/02.jpg",
-        "imagens/posts-avulsos/03.jpg",
-        "imagens/posts-avulsos/04.jpg",
-        "imagens/posts-avulsos/05.jpg",
-        "imagens/posts-avulsos/06.jpg"
-      ],
-      "categoria": "Social media"
-    },
-    {
       "imagem": "imagens/tendencias-2025/capa.jpg",
       "titulo": "Tendências 2025",
       "titulo_en": "2025 Trends",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/tendencias-2025/01.jpg",
         "imagens/tendencias-2025/02.jpg",
@@ -346,6 +382,8 @@
       "imagem": "imagens/rezende-inspira/capa.jpg",
       "titulo": "Rezende Inspira",
       "titulo_en": "Rezende Inspira",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/rezende-inspira/01.jpg",
         "imagens/rezende-inspira/02.jpg",
@@ -358,6 +396,8 @@
       "imagem": "imagens/receitas-para-o-lar/capa.jpg",
       "titulo": "Receitas para o Lar",
       "titulo_en": "Recipes for the Home",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/receitas-para-o-lar/01.jpg",
         "imagens/receitas-para-o-lar/02.jpg",
@@ -371,6 +411,8 @@
       "imagem": "imagens/manta-de-telhado-brasilit/capa.jpg",
       "titulo": "Manta de Telhado Brasilit",
       "titulo_en": "Brasilit roof membrane",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/manta-de-telhado-brasilit/01.jpg",
         "imagens/manta-de-telhado-brasilit/02.jpg",
@@ -384,6 +426,8 @@
       "imagem": "imagens/dia-do-amigo/capa.jpg",
       "titulo": "Dia do Amigo",
       "titulo_en": "Friend's Day",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/dia-do-amigo/01.jpg",
         "imagens/dia-do-amigo/02.jpg",
@@ -393,8 +437,10 @@
     },
     {
       "imagem": "imagens/sempre-tem-uma-rz-por-perto/capa.jpg",
-      "titulo": "Sempre tem uma RZ por perto",
-      "titulo_en": "There is always a store nearby",
+      "titulo": "Sempre tem uma Rezende por perto",
+      "titulo_en": "Rezende is always nearby",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/sempre-tem-uma-rz-por-perto/01.jpg",
         "imagens/sempre-tem-uma-rz-por-perto/02.jpg",
@@ -410,6 +456,8 @@
       "imagem": "imagens/carrossel-preparado-para-as-chuvas/capa.jpg",
       "titulo": "Carrossel – Preparado para as chuvas?",
       "titulo_en": "Carousel – Ready for the rain?",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/carrossel-preparado-para-as-chuvas/01.jpg",
         "imagens/carrossel-preparado-para-as-chuvas/02.jpg",
@@ -424,6 +472,8 @@
       "imagem": "imagens/carrossel-hidraulica/capa.jpg",
       "titulo": "Carrossel – Hidráulica",
       "titulo_en": "Carousel – Plumbing",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2026",
       "galeria": [
         "imagens/carrossel-hidraulica/01.jpg",
         "imagens/carrossel-hidraulica/02.jpg",
@@ -439,6 +489,8 @@
       "imagem": "imagens/carrossel-beneficios-do-drywall/capa.jpg",
       "titulo": "Carrossel – Benefícios do Drywall",
       "titulo_en": "Carousel – Drywall benefits",
+      "cliente": "Rezende Materiais Para Construção S/A",
+      "ano": "2024",
       "galeria": [
         "imagens/carrossel-beneficios-do-drywall/01.jpg",
         "imagens/carrossel-beneficios-do-drywall/02.jpg",
@@ -451,9 +503,11 @@
       "categoria": "Social media"
     },
     {
-      "imagem": "imagens/lettuce-campanha-de-promocoes/capa.jpg",
+      "imagem": "imagens/lettuce-campanha-de-promocoes/02.jpg",
       "titulo": "Lettuce – Campanha de Promoções",
       "titulo_en": "Lettuce – Promotions campaign",
+      "cliente": "Lettuce via WX3",
+      "ano": "2026",
       "galeria": [
         "imagens/lettuce-campanha-de-promocoes/01.jpg",
         "imagens/lettuce-campanha-de-promocoes/02.jpg",
@@ -469,8 +523,10 @@
     },
     {
       "imagem": "imagens/neomove/capa.jpg",
-      "titulo": "NeoMove",
-      "titulo_en": "NeoMove",
+      "titulo": "Coleção NeoMove | DMFIT",
+      "titulo_en": "NeoMove Collection | DMFIT",
+      "cliente": "DMFIT Via WX3",
+      "ano": "2026",
       "galeria": [
         "imagens/neomove/01.jpg",
         "imagens/neomove/02.jpg",
@@ -480,9 +536,11 @@
       "categoria": "Destaques"
     },
     {
-      "imagem": "imagens/marini-interiores-paisagismo/capa.jpg",
+      "imagem": "imagens/marini-interiores-paisagismo/02.jpg",
       "titulo": "Marini – Interiores & Paisagismo",
       "titulo_en": "Marini – Interiors & Landscaping",
+      "cliente": "Marini",
+      "ano": "2025",
       "galeria": [
         "imagens/marini-interiores-paisagismo/01.jpg",
         "imagens/marini-interiores-paisagismo/02.jpg",
@@ -496,6 +554,8 @@
       "imagem": "imagens/dona-anna-pizzaria-artesanal/capa.jpg",
       "titulo": "Dona Anna – Pizzaria Artesanal",
       "titulo_en": "Dona Anna – Artisan Pizzeria",
+      "cliente": "Donna Anna",
+      "ano": "2025",
       "galeria": [
         "imagens/dona-anna-pizzaria-artesanal/01.jpg",
         "imagens/dona-anna-pizzaria-artesanal/02.jpg",
@@ -512,6 +572,8 @@
       "imagem": "imagens/lumina-collection/capa.jpg",
       "titulo": "Lumina Collection",
       "titulo_en": "Lumina Collection",
+      "cliente": "CCM SPORTS via WX3",
+      "ano": "2026",
       "galeria": [
         "imagens/lumina-collection/01.jpg",
         "imagens/lumina-collection/02.jpg",
