@@ -1,0 +1,22 @@
+media:
+  input: imagens
+  output: imagens
+content:
+  - name: trabalhos
+    label: Trabalhos
+    type: file
+    path: pecas.json
+    fields:
+      - name: pecas
+        label: Peças
+        type: object
+        list: true
+        fields:
+          - { name: imagem, label: Imagem, type: image, required: true }
+          - { name: titulo, label: Título, type: string }
+          - name: categoria
+            label: Categoria
+            type: select
+            required: true
+            options:
+              values: [Destaques, Social media, Documentos, Envelopamento e adesivos, Estampas, Embalagens]
