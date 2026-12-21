@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Igor Bibeer | Designer Gráfico</title>
+<meta name="description" content="Portfólio de Igor Bibeer, designer gráfico para mídias digitais e impressas.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#000;--mute:#5c5c5c;--line:#ddd;--tile:#f2f2f2;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--fg:#fff;--mute:#a8a8a8;--line:#2c2c2c;--tile:#161616}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 17px/1.55 Archivo,Arial,sans-serif;padding:0 4vw}
+a{color:inherit;text-underline-offset:4px}
+nav{display:flex;flex-wrap:wrap;gap:24px;justify-content:flex-end;padding:20px 0;font-size:15px}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+h1{font-size:clamp(3rem,12.4vw,13rem);line-height:.9;font-stretch:115%;font-weight:800;letter-spacing:-.03em;padding:4vh 0 24px}
+.intro{display:flex;flex-wrap:wrap;gap:12px 48px;justify-content:space-between;border-top:1px solid var(--line);padding:20px 0 40px}
+.intro p{max-width:34ch;font-size:1.25rem}
+h2{font-size:clamp(1.6rem,3vw,2.4rem);font-stretch:115%;margin-bottom:24px}
+section{padding:56px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.grid button{background:var(--tile);aspect-ratio:1;overflow:hidden;padding:0}
+.grid img{width:100%;height:100%;object-fit:cover;display:block}
+.cats a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(1.3rem,3.5vw,2.6rem);text-decoration:none}
+.cats a:hover{text-decoration:underline}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 64px}
+.about>p:first-of-type{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3}
+.about p+p{color:var(--mute)}
+.contact a{display:block;font-size:clamp(1.3rem,4.5vw,3.5rem);font-weight:600;margin-bottom:8px;overflow-wrap:anywhere}
+footer{display:flex;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+dialog{margin:auto;border:0;background:none;max-width:94vw;max-height:94vh}
+dialog img{max-width:94vw;max-height:90vh;display:block}
+dialog::backdrop{background:rgba(0,0,0,.92)}
+.filtros{display:flex;flex-wrap:wrap;gap:8px 24px;margin-bottom:24px}
+.filtros button{padding:4px 0}
+.filtros [aria-pressed=true]{text-decoration:underline;text-underline-offset:6px;font-weight:700}
+</style>
+</head>
+<body>
+<nav>
+<a href="#trabalhos" data-en="Work">Trabalhos</a>
+<a href="#sobre" data-en="About">Sobre</a>
+<a href="#contato" data-en="Contact">Contato</a>
+<button id="lang" type="button">English</button>
+</nav>
+
+<main>
+<h1>IGOR BIBEER</h1>
+<div class="intro">
+<p data-en="Graphic designer for digital and print media">Designer gráfico para mídias digitais e impressas</p>
+<p data-en="I turn strategy into visual identity.">Transformo estratégia em identidade visual.</p>
+</div>
+
+<section id="trabalhos">
+<div class="filtros" id="filtros"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="sobre">
+<h2 data-en="About">Sobre</h2>
+<div class="about">
+<p data-en="With 7 years of experience, I lead creative processes focused on aesthetic curation and brand consistency, from concept to final delivery.">Com 7 anos de experiência, lidero processos criativos com foco na curadoria estética e na consistência da marca, do conceito à entrega final.</p>
+<p data-en="My work combines technical precision (from print to digital) with a strategic view of campaigns and branding. I specialize in organizing creative workflows that ensure efficiency, scalability and high visual impact. A technology and new-media enthusiast, I use design to create real connections between brands and people.">Minha atuação une a precisão técnica (do impresso ao digital) à visão estratégica de campanhas e branding. Sou especialista em organizar fluxos criativos que garantem eficiência, escalabilidade e alto impacto visual. Entusiasta de tecnologia e novas linguagens, utilizo o design para criar conexões reais entre marcas e pessoas.</p>
+</div>
+</section>
+
+<section id="contato" class="contact">
+<h2 data-en="Contact">Contato</h2>
+<a href="https://wa.me/5522988347621">+55 (22) 98834-7621</a>
+<a href="mailto:igorhfb@gmail.com">igorhfb@gmail.com</a>
+</section>
+</main>
+
+<footer>
+<a href="https://www.behance.net/igorhfb">Behance</a>
+<a href="https://www.linkedin.com/in/igorbibeer/">LinkedIn</a>
+</footer>
+
+<dialog id="zoom"><img alt="Peça ampliada"></dialog>
+
+<script>
+const EN = {"Todos":"All","Destaques":"Highlights","Social media":"Social media","Documentos":"Documents","Envelopamento e adesivos":"Wraps and decals","Estampas":"Prints","Embalagens":"Packaging"};
+const zoom = document.getElementById("zoom"), grid = document.getElementById("grid"), filtros = document.getElementById("filtros");
+let pecas = [], atual = "Todos";
+function desenhar() {
+  const cats = ["Todos", ...new Set(pecas.map(p => p.categoria).filter(Boolean))];
+  filtros.replaceChildren(...cats.map(c => {
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = en ? EN[c] || c : c;
+    b.setAttribute("aria-pressed", c === atual);
+    b.onclick = () => { atual = c; desenhar(); };
+    return b;
+  }));
+  grid.replaceChildren(...pecas.filter(p => p.imagem && (atual === "Todos" || p.categoria === atual)).map(p => {
+    const b = document.createElement("button"), img = new Image();
+    const src = p.imagem.replace(/^\//, "");
+    b.type = "button"; img.loading = "lazy"; img.src = src; img.alt = p.titulo || p.categoria || "";
+    b.append(img);
+    b.onclick = () => { zoom.firstElementChild.src = src; zoom.showModal(); };
+    return b;
+  }));
+}
+zoom.onclick = () => zoom.close();
+fetch("pecas.json", {cache: "no-cache"}).then(r => r.json())
+  .then(d => { pecas = d.pecas.reverse(); desenhar(); })
+  .catch(() => grid.textContent = "Não foi possível carregar os trabalhos. Atualize a página.");
+
+let en = false;
+const textos = document.querySelectorAll("[data-en]");
+textos.forEach(el => el.dataset.pt = el.textContent);
+document.getElementById("lang").onclick = e => {
+  en = !en;
+  textos.forEach(el => el.textContent = en ? el.dataset.en : el.dataset.pt);
+  document.documentElement.lang = en ? "en" : "pt-BR";
+  e.target.textContent = en ? "Português" : "English";
+  desenhar();
+};
+</script>
+</body>
+</html>
