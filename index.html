@@ -26,9 +26,18 @@ section{padding:56px 0}
 .grid img{width:100%;height:100%;object-fit:cover;display:block}
 .cats a{display:block;padding:14px 0;border-bottom:1px solid var(--line);font-size:clamp(1.3rem,3.5vw,2.6rem);text-decoration:none}
 .cats a:hover{text-decoration:underline}
-.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px 64px}
-.about>p:first-of-type{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3}
-.about p+p{color:var(--mute)}
+.about{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:32px 64px;align-items:start}
+.about .foto{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:4px;background:var(--tile)}
+.about .txt p:first-child{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;margin-bottom:24px}
+.about .txt p+p{color:var(--mute)}
+@media(max-width:700px){.about{grid-template-columns:1fr}.about .foto{max-width:260px}}
+.marcas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 64px}
+.marcas h3{font-size:1rem;font-weight:700;margin-bottom:12px}
+.marcas h4{font-size:.9rem;font-weight:400;color:var(--mute);margin:20px 0 8px}
+.lista{display:flex;flex-wrap:wrap;gap:6px 28px;font-size:1.15rem}
+.pager{display:flex;justify-content:space-between;gap:24px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
+.pager a{text-decoration:none;max-width:45%}.pager a:hover{text-decoration:underline}
+.pager small{display:block;color:var(--mute);font-size:.85rem}
 .contact a{display:block;font-size:clamp(1.3rem,4.5vw,3.5rem);font-weight:600;margin-bottom:8px;overflow-wrap:anywhere}
 footer{display:flex;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
 dialog{margin:auto;border:0;background:none;max-width:94vw;max-height:94vh}
@@ -44,14 +53,19 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 [hidden]{display:none!important}
 </style>
 <meta property="og:title" content="Igor Bibeer | Designer Gráfico">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://igorbibeer.com.br/">
+<meta property="og:image" content="https://igorbibeer.com.br/imagens/alma-carioca/capa.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Portfólio de design para mídias digitais e impressas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Ctext x='16' y='22' fill='white' font-family='Arial' font-weight='bold' font-size='16' text-anchor='middle'%3EIB%3C/text%3E%3C/svg%3E">
-<style>.zap{position:fixed;right:16px;bottom:16px;background:var(--fg);color:var(--bg);padding:12px 20px;border-radius:99px;text-decoration:none;font-weight:600}footer{padding-bottom:88px}</style>
+<style>.zap{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.28);transition:transform .15s}.zap:hover{transform:scale(1.08)}.zap svg{width:34px;height:34px}footer{padding-bottom:88px}</style>
 </head>
 <body>
 <nav>
 <a href="#trabalhos" data-en="Work">Trabalhos</a>
 <a href="#sobre" data-en="About">Sobre</a>
+<a href="#marcas" data-en="Brands">Marcas</a>
 <a href="#contato" data-en="Contact">Contato</a>
 <button id="lang" type="button">English</button>
 </nav>
@@ -73,8 +87,28 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 <section id="sobre">
 <h2 data-en="About">Sobre</h2>
 <div class="about">
+<img class="foto" src="imagens/igor.jpg" alt="Igor Bibeer" width="900" height="1200">
+<div class="txt">
 <p data-en="With 7 years of experience, I lead creative processes focused on aesthetic curation and brand consistency, from concept to final delivery.">Com 7 anos de experiência, lidero processos criativos com foco na curadoria estética e na consistência da marca, do conceito à entrega final.</p>
 <p data-en="My work combines technical precision (from print to digital) with a strategic view of campaigns and branding. I specialize in organizing creative workflows that ensure efficiency, scalability and high visual impact. A technology and new-media enthusiast, I use design to create real connections between brands and people.">Minha atuação une a precisão técnica (do impresso ao digital) à visão estratégica de campanhas e branding. Sou especialista em organizar fluxos criativos que garantem eficiência, escalabilidade e alto impacto visual. Entusiasta de tecnologia e novas linguagens, utilizo o design para criar conexões reais entre marcas e pessoas.</p>
+</div>
+</div>
+</section>
+
+<section id="marcas">
+<h2 data-en="Brands">Marcas</h2>
+<div class="marcas">
+<div>
+<h3 data-en="Worked with directly">Trabalhei diretamente com</h3>
+<p class="lista"><a href="https://rezendeconstrucao.com.br/" target="_blank" rel="noopener">Rezende Materiais para Construção</a><a href="https://apaenovafriburgo.org.br/" target="_blank" rel="noopener">Apae Nova Friburgo</a><a href="https://wx3.com.br/" target="_blank" rel="noopener">WX3</a></p>
+</div>
+<div>
+<h3 data-en="Also worked with, through other companies">Também atendi, por meio de outras empresas</h3>
+<h4 data-en="At Rezende, as a designer">Na Rezende, como designer</h4>
+<p class="lista"><span>Suvinil</span><span>Lorenzetti</span><span>Atlas</span><span>Quartzolit</span></p>
+<h4 data-en="At WX3, as an art director">Na WX3, como diretor de arte</h4>
+<p class="lista"><a href="https://loja.stam.com.br/" target="_blank" rel="noopener">STAM</a><a href="https://www.instagram.com/ccmsportsoficial/" target="_blank" rel="noopener">CCM Sports</a><a href="https://www.gomaxfitness.com.br/" target="_blank" rel="noopener">Gomax Fitness</a><a href="https://www.informalinn.com.br/" target="_blank" rel="noopener">Informal Inn</a><a href="https://www.aqnsport.com.br/" target="_blank" rel="noopener">AQN Sport</a><a href="https://www.gkdfitness.com.br/" target="_blank" rel="noopener">GKD Fitness</a><a href="https://www.uselettuce.com.br/" target="_blank" rel="noopener">Lettuce</a><a href="https://www.ahavastore.com.br/" target="_blank" rel="noopener">Ahava Store</a><a href="https://www.wermar.com.br/" target="_blank" rel="noopener">Wermar</a></p>
+</div>
 </div>
 </section>
 
@@ -89,7 +123,7 @@ dialog::backdrop{background:rgba(0,0,0,.92)}
 <a href="https://www.behance.net/igorhfb">Behance</a>
 <a href="https://www.linkedin.com/in/igorbibeer/">LinkedIn</a>
 </footer>
-<a class="zap" href="https://wa.me/5522988347621">WhatsApp</a>
+<a class="zap" href="https://wa.me/5522988347621" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4.5a11.5 11.5 0 0 0-9.9 17.3L4.5 27.5l5.9-1.5A11.5 11.5 0 1 0 16 4.5z" stroke="#fff" stroke-width="2.3" stroke-linejoin="round"/><path fill="#fff" d="M12 10.3c-.5.3-1 1.2-.8 2.4.6 2.9 3.5 6 6.9 7.2 1.2.4 2.2 0 2.7-.9.2-.4.1-.8-.2-1l-2-1.2c-.3-.2-.7-.1-.9.1l-.7.8c-1.2-.5-2.5-1.8-3-3l.8-.7c.2-.2.3-.6.1-.9l-1.2-2c-.2-.3-.6-.4-1-.2z"/></svg></a>
 
 <script>
 const EN = {"Campanhas e eventos":"Campaigns and events","Envelopamento e adesivos":"Wraps and decals","Estampas e uniformes":"Prints and uniforms","Todos":"All","Destaques":"Highlights","Social media":"Social media","Documentos":"Documents","Envelopamento e adesivos":"Wraps and decals","Estampas":"Prints","Embalagens":"Packaging"};
@@ -129,7 +163,20 @@ function mostrar() {
   const fotos = ((p.galeria && p.galeria.length) ? p.galeria : [p.imagem]).filter(Boolean).map(s => {
     const img = new Image(); img.src = caminho(s); img.alt = titulo; return img;
   });
-  detalhe.replaceChildren(voltar, el("h2", titulo), el("p", [p.cliente, p.ano].filter(Boolean).join(", ")), el("p", texto), ...fotos);
+  const lista = pecas.filter(x => x.imagem && (atual === "Todos" || x.categoria === atual));
+  const base = lista.includes(p) ? lista : pecas.filter(x => x.imagem);
+  const i = base.indexOf(p), n = base.length;
+  const nome = x => (en && x.titulo_en) || x.titulo || x.categoria || "";
+  const pager = document.createElement("div"); pager.className = "pager";
+  if (n > 1) {
+    const mk = (x, rot, seta, esq) => {
+      const a = document.createElement("a"); a.href = "#peca-" + id(x); if (!esq) a.style.textAlign = "right";
+      const s = document.createElement("small"); s.textContent = esq ? seta + " " + rot : rot + " " + seta;
+      a.append(s, nome(x)); return a;
+    };
+    pager.append(mk(base[(i - 1 + n) % n], en ? "Previous" : "Anterior", "←", true), mk(base[(i + 1) % n], en ? "Next" : "Próximo", "→", false));
+  }
+  detalhe.replaceChildren(voltar, el("h2", titulo), el("p", [p.cliente, p.ano].filter(Boolean).join(", ")), el("p", texto), ...fotos, pager);
 }
 window.addEventListener("hashchange", () => {
   mostrar();
